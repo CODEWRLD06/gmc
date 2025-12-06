@@ -95,7 +95,7 @@ export default function SideBar() {
                             Pillars
                         </Link>
                     </li>
-                    <li>
+                    {/* <li>
                         <Link
                             href="/structures"
                             onClick={closeSideBar}
@@ -112,7 +112,7 @@ export default function SideBar() {
                         >
                             Goals
                         </Link>
-                    </li>
+                    </li> */}
                     <li>
                         <Link
                             href="/contact"
