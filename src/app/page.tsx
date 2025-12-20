@@ -10,7 +10,7 @@ export default function Home() {
       <div className={styles.hero}>
         <div className={styles.heroContent}>
           <div className={styles.logoContainer}>
-              <Image src={Logo} alt="logo" width={400} height={400} className={styles.logo}/>
+              <Image src={Logo} alt="logo" width={400} height={400} className={styles.logo} priority/>
               <h2>Glorious Mandarin Company</h2>
           </div>
           
